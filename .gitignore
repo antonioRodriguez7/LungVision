@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Dataset y resultados locales
+data/
+resultados/
+
+# Modelos y archivos de datos
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Configuracion local
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
